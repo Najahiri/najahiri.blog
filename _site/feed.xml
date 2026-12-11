@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>A Hole in the Ground</title>
+  <subtitle>In a Hole in the Ground there lived a Game Master.</subtitle>
+  <link href="https://najahiri.blog/feed.xml" rel="self" />
+  <link href="https://najahiri.blog/" />
+  <updated>2026-11-13T20:30:00Z</updated>
+  <id>https://najahiri.blog/</id>
+  <author>
+    <name>Daniele Dimonte</name>
+    <email>daniele@dimonte.me</email>
+  </author>
+  <entry>
+    <title>From an Idea</title>
+    <link href="https://najahiri.blog/1.%20from-an-idea/" />
+    <updated>2025-06-30T09:00:00Z</updated>
+    <id>https://najahiri.blog/1.%20from-an-idea/</id>
+    <content type="html">&lt;blockquote&gt;
+&lt;p&gt;To achieve something there is no way around trying it first.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;This sentence, which is an oversimplification to say the least, encompasses a strong principle for me. Of course to achieve a project you have to start it, but the truth is that before the project starts, only the idea of it exists. When we think of RPGs in particular, this is a recurring topic. Thinking about one&#39;s next session, adventure, campaign, comes with fears and insecurities.&lt;/p&gt;
+&lt;p&gt;An idea until realization remains just that: an idea. As such it&#39;s very hard to believe it will succeed to exist outside of our mind. An idea has no body, only concepts. What if the core concept is not strong enough? What if nobody wants to play in my campaign? What if my plot is not accomplishing what I want at the table? &amp;quot;What ifs&amp;quot; curse the mind of the dreamer.&lt;/p&gt;
+&lt;p&gt;This is where the trying part comes in. If you have the idea, you&#39;re already the perfect candidate to try it. Because you thought about it, it means this project comes from you. Nobody else can realize your vision, as nobody can read your mind: it&#39;s yours, after all.&lt;/p&gt;
+&lt;p&gt;So the only way the project can happen, the idea can become reality, is to make yourself the vehicle for it. Just try it.&lt;/p&gt;
+&lt;p&gt;I thought of having a blog. I wonder what should I do about that...&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Experience points in Original Dungeons and Dragons</title>
+    <link href="https://najahiri.blog/2.%20experience-points-in-original-dungeons-and-dragons/" />
+    <updated>2025-07-07T16:51:00Z</updated>
+    <id>https://najahiri.blog/2.%20experience-points-in-original-dungeons-and-dragons/</id>
+    <content type="html">&lt;p&gt;I like to look at numbers and (despite my colorblindness) at colorful graphs. As an excuse for doing that, I decided to look at how leveling up worked in Dungeons and Dragons in older editions.&lt;/p&gt;
+&lt;p&gt;My secondary goal is to simplify class conversion between older editions of DnD, but to achieve this, I first need to understand their core mechanics. Join me as we explore this process!&lt;/p&gt;
+&lt;h1&gt;Introduction&lt;/h1&gt;
+&lt;p&gt;When the necessity of telling stories of &lt;strong&gt;heroes&lt;/strong&gt; who would become more powerful with time emerged, DnD&#39;s designers (like many others before and after them) decided to encode this growth through a &lt;strong&gt;level system&lt;/strong&gt;. As your character performs actions, they gain a metacurrency called &lt;strong&gt;experience&lt;/strong&gt;, and accumulating more of it increases their level. The higher the level, the stronger the character.&lt;/p&gt;
+&lt;p&gt;While the rate of experience gain per level could be constant, if stories focus on characters becoming increasingly powerful over time, it&#39;s natural for the experience required between levels to grow progressively larger.&lt;/p&gt;
+&lt;h1&gt;Experience points for basic classes&lt;/h1&gt;
+&lt;p&gt;The first version of Dungeons and Dragons (usually denoted as ODnD) comes out in 1974 in the form of a boxset containing three little brown books (3LBB), &lt;em&gt;Man &amp;amp; Magic&lt;/em&gt;, &lt;em&gt;Monsters &amp;amp; Treasures&lt;/em&gt; and &lt;em&gt;The Underworld &amp;amp; Wilderness Adventures&lt;/em&gt;. In this first form, the game only featured the three basic classes of &lt;em&gt;Fighting-Man&lt;/em&gt;, &lt;em&gt;Magic-User&lt;/em&gt;, and &lt;em&gt;Cleric&lt;/em&gt;&lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;https://najahiri.blog/2.%20experience-points-in-original-dungeons-and-dragons/#fn1&quot; id=&quot;fnref1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt;, and the difference between these classes is relatively small, when compared to later editions. While all the numerical values (like saving throws, hit dice or fighting capability/attack matrix) naturally improve as the character levels up, the specific class offers almost no additional skills or abilities to them. Of course, a higher level Magic-User will be able to use higher level magic, and a Fighting-Man who acquired the title of Lord or more will be able to become a Baron of the land, but not more than that is present in the books.&lt;/p&gt;
+&lt;p&gt;This means that when we look at the experience needed to level up for each class, the progressions might differ but not substantially. This is easily observed by plotting the experience necessary to level up.&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src=&quot;https://najahiri.blog/assets/img/total-exp-per-level-ODnD.png&quot; alt=&quot;Total Experience per Level (ODnD)&quot;&gt;
+  &lt;figcaption&gt;Total Experience per Level (ODnD)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;While in the graph we see only the plot until level 8-11 (depending on the class), the text explicitly states that &amp;quot;there is no theoretical limit to how high a character might progress&amp;quot;. It then proceeds to neglect any concrete way in which this might be carried on.&lt;/p&gt;
+&lt;p&gt;It can be useful, however, to look at the experience gap per level, i.e., the graph plotting the specific amounts necessary to advance from one level to the next. In this case we notice that the experience gap reaches a plateau for the &lt;em&gt;Magic-User&lt;/em&gt;.&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src=&quot;https://najahiri.blog/assets/img/experience-per-increment-odnd.png&quot; alt=&quot;Experience per Increment (ODnD)&quot;&gt;
+  &lt;figcaption&gt;Experience per Increment (ODnD)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;This tells us the designers had in mind, at least when 3LBB came out, two things: for low values of experience, some sort of &lt;strong&gt;exponential growth&lt;/strong&gt; should be used, and for higher levels a &lt;strong&gt;linear growth&lt;/strong&gt;, with a &lt;strong&gt;constant increment&lt;/strong&gt; would be the way to go. Interestingly enough, we will see that in the three years in which ODnD received further development, this idea stayed constant, although the span of levels in which the exponential growth would be used became larger and larger. Given that in the expansions we will discuss below higher levels are discussed, it is still worth to make a decision on how to treat higher levels for these three classes.&lt;/p&gt;
+&lt;p&gt;For the &lt;em&gt;Magic-User&lt;/em&gt; the answer is simple, as both from level 9 to 10 as well as 10 to 11 the necessary experience to level up was equal to 100&#39;000 experience points, so we can confidently fix this as the fixed amount to level up further. This also suggests that for the &lt;em&gt;Fighting-Man&lt;/em&gt; we can fix 120&#39;000 as the fixed amount, as this was the amount to level up from level 8 to level 9 and it&#39;s comparable with the &lt;em&gt;Magic-User&lt;/em&gt;&#39;s amount. For the &lt;em&gt;Cleric&lt;/em&gt; the computation is a bit more ambiguous in principle, as the maximum experience to level up for it was 50&#39;000 (7 to 8). Given that the total experience to get to level 8 is 100&#39;000 and that the experience to level up should be somehow comparable to the other two basic classes, we also fix the cleric at a fixed growth of 100&#39;000 for any further level &lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;https://najahiri.blog/2.%20experience-points-in-original-dungeons-and-dragons/#fn2&quot; id=&quot;fnref2&quot;&gt;[2]&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;p&gt;Before taking a look at the expansion in the later years, it is interesting &lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;https://najahiri.blog/2.%20experience-points-in-original-dungeons-and-dragons/#fn3&quot; id=&quot;fnref3&quot;&gt;[3]&lt;/a&gt;&lt;/sup&gt; to look at a reversed version of our first graph: if the first graph tells us directly how much experience you need to level up, the inverted graph allows us to compare the level progression between classes while keeping the experience amount fixed. A big difference can be expected (and indeed, observed), for higher levels, so we look at this graph only until a total amount of experience of 50&#39;000 (corresponding to levels 6/7).&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src=&quot;https://najahiri.blog/assets/img/level-per-experience-odnd.png&quot; alt=&quot;Level per Experience (ODnD)&quot;&gt;
+  &lt;figcaption&gt;Level per Experience (ODnD)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;Beautiful.&lt;/p&gt;
+&lt;h1&gt;Experience points in the supplements&lt;/h1&gt;
+&lt;p&gt;Between 1975 and 1976, ODnD receives three supplements, expanding the lore for the world, adding additional rules, and overall refining the game that DnD was shaping to be. For our discussion about experience, we see the notable introduction of several new classes, with very different approaches to leveling up.&lt;/p&gt;
+&lt;p&gt;In the &lt;em&gt;Greyhawk&lt;/em&gt; (GH) supplement we see the introduction of the &lt;em&gt;Paladin&lt;/em&gt; and the first appearance of the &lt;em&gt;Thief&lt;/em&gt; (together with its pesky abilities). While the &lt;em&gt;Paladin&lt;/em&gt; just follows the experience table of the &lt;em&gt;Fighting-Man&lt;/em&gt; (or better, no alternative experience table is given), the &lt;em&gt;Thief&lt;/em&gt; makes explicit how to compute experience necessary to level up at higher levels. Indeed, we observe that the linear growth is there confirmed, with a fixed amount (of 125&#39;000 experience points for each level above the 10th) being added for each level up.&lt;/p&gt;
+&lt;p&gt;It&#39;s in the &lt;em&gt;Blackmoor&lt;/em&gt; (BM) supplement that we see new concepts emerge: in BM two classes are introduced, the &lt;em&gt;Monk&lt;/em&gt; and the &lt;em&gt;Assassin&lt;/em&gt;. For both we now see that the linear behavior emerges way later, with the exponential growth describing the experience distribution also for levels way above the initial ones given in 3LBB. While there we saw explicit values only up to level 11, in the years after the release clearly higher levels had started to hit the table, and BM gives explicit values up to level 16.&lt;/p&gt;
+&lt;p&gt;Moreover, the &lt;em&gt;Assassin&lt;/em&gt; showed for the first time a way to get experience related to class features, as in the fact that an &lt;em&gt;Assassin&lt;/em&gt; gets extra experience if they manage to complete their assassination tasks successfully. So the concept of experience and what it meant to level up was clearly being thought through.&lt;/p&gt;
+&lt;p&gt;Finally, while the concept of maximum attainable level was already introduced for demihumans, it&#39;s only with the &lt;em&gt;Assassin&lt;/em&gt; as well as with the &lt;em&gt;Druid&lt;/em&gt;, introduced in &lt;em&gt;Eldritch Wizardry&lt;/em&gt; (EW), that a maximum attainable level is set &lt;strong&gt;for classes&lt;/strong&gt;.&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src=&quot;https://najahiri.blog/assets/img/total-experience-per-level-odnd-&amp;-supplements.png&quot; alt=&quot;Total Experience per Level (ODnD &amp; Supplements)&quot;&gt;
+  &lt;figcaption&gt;Total Experience per Level (ODnD &amp; Supplements)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h1&gt;Conclusion&lt;/h1&gt;
+&lt;p&gt;It&#39;s fascinating for me to look back at how the first attempts at defining a concept which is now core to modern DnD were carried on. From the get-go, there was an idea of exponential growth, mixed with the easy placeholder solution of linear growth after a threshold. The consequences of a system in which the characters are ever-growing is fascinating, letting a Referee or a player imagine their characters growing indefinitely, at the price of numbers which make no sense. I doubt anyone ever played a level 100 &lt;em&gt;Fighting-Man&lt;/em&gt;, but this version of DnD certainly allowed you, at least theoretically, to find the requirements in experience points for it.&lt;/p&gt;
+&lt;p&gt;In my opinion, while the necessity for experience came from the requirement of describing characters who could &amp;quot;level up&amp;quot; out of the ordinary into the extra-ordinary, this mixed approach suggests an evolving understanding of the game&#39;s ultimate scope. Exponential growth, by its nature, creates an impossibly high ceiling, making it suitable for systems with bounded levels. Conversely, a linear progression aligns better with a system where encounter complexity scales slowly alongside character power. This mix could work only up to a point and it naturally changed in later editions of the game.&lt;/p&gt;
+&lt;p&gt;The next step will be to conduct a similar analysis for DnD B/X, where we will see how the introduction of more complex classes required a more thorough reflection on experience points, but I leave this for a future post!&lt;/p&gt;
+&lt;hr class=&quot;footnotes-sep&quot;&gt;
+&lt;section class=&quot;footnotes&quot;&gt;
+&lt;ol class=&quot;footnotes-list&quot;&gt;
+&lt;li id=&quot;fn1&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;
+Interestingly enough, it also used a description of a character divided in classes and (sic) races, approach that was then put aside with the so-called B/X version of the game (corresponding to the 1977 &lt;em&gt;Basic Set&lt;/em&gt; and whose most definitive version can be found in the &lt;em&gt;Rules Cyclopedia&lt;/em&gt;, 1991), while it was fully embraced in the Advanced version of the game (usually denoted as ADnD and corresponding to the first iteration of the triple &lt;em&gt;Player&#39;s Handbook&lt;/em&gt;, &lt;em&gt;Monster Manual&lt;/em&gt; and &lt;em&gt;Dungeon Master&#39;s Guide&lt;/em&gt; from 1977).
+ &lt;a href=&quot;https://najahiri.blog/2.%20experience-points-in-original-dungeons-and-dragons/#fnref1&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&quot;fn2&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;
+Notice that this is a clearly arbitrary decision. I decided to follow here the direction taken in &lt;a href=&quot;https://traversefantasy.itch.io/fmc&quot;&gt;Fantastic Medieval Campaign&lt;/a&gt;, by Marcia B, but there are different ways to go about this (check &lt;a href=&quot;https://whiteboxgame.blogspot.com/&quot;&gt;WhiteBox&lt;/a&gt; or &lt;a href=&quot;https://www.mythmeregames.com/collections/swords-wizardry&quot;&gt;Swords &amp;amp; Wizardry&lt;/a&gt; for different examples).
+ &lt;a href=&quot;https://najahiri.blog/2.%20experience-points-in-original-dungeons-and-dragons/#fnref2&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&quot;fn3&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;
+Very much a personal opinion.
+ &lt;a href=&quot;https://najahiri.blog/2.%20experience-points-in-original-dungeons-and-dragons/#fnref3&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/section&gt;
+</content>
+  </entry>
+  <entry>
+    <title>From Dungeons to Dialogues: Random Social Disruptions</title>
+    <link href="https://najahiri.blog/3.%20from-dungeons-to-dialogues-random-social-disruption/" />
+    <updated>2025-07-23T15:37:00Z</updated>
+    <id>https://najahiri.blog/3.%20from-dungeons-to-dialogues-random-social-disruption/</id>
+    <content type="html">&lt;p&gt;I often wonder how in a TTRPG one could transpose some of the mechanics usually associated to dungeon exploration to social investigation.&lt;/p&gt;
+&lt;p&gt;After all, navigating a dungeon, avoiding traps and fighting monsters might be reimagined as investigating a case, figuring out who is lying and extracting information in a conversation.&lt;/p&gt;
+&lt;p&gt;Following this line of thought, it can be interesting to rethink random encounters in a social framework. Ultimately random encounters are a way to spice up the exploration, and the more connected to the story/world the scene is set in, the better.&lt;/p&gt;
+&lt;p&gt;As a starting point, I thought I would produce a list of 20 possible &lt;em&gt;Random Social Disruptions&lt;/em&gt; to give an idea of what I mean. This can serve as a starting point for a Referee to build their own list or use it as is.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How to make it work&lt;/strong&gt;: if a conversation seems to go long (according to Referee&#39;s judgement), roll a d6. On a 6, roll on the table below and interpret and use the disruption into the ongoing conversation.&lt;/p&gt;
+&lt;p&gt;Remember, each disruption is an opportunity for expanding on the world structure, give new information to the players or simply to give them a chance to roleplay their characters.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;You are talking with Tomàthias, the local informant. They know where the killer went, and they are ready to spill the beans, when all of a sudden...&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;em&gt;&lt;strong&gt;Dart&lt;/strong&gt; to the neck: they have been poisoned!&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&amp;quot;By the way, &lt;u&gt;[[NPC]]&lt;/u&gt; &lt;strong&gt;sends their regards&lt;/strong&gt;. Took your advice, apparently.&amp;quot;&lt;/li&gt;
+&lt;li&gt;&amp;quot;I think we should &lt;strong&gt;go somewhere&lt;/strong&gt; more private for this.&amp;quot;&lt;/li&gt;
+&lt;li&gt;&amp;quot;I want &lt;strong&gt;more money&lt;/strong&gt;!&amp;quot;&lt;/li&gt;
+&lt;li&gt;&amp;quot;Have you heard there is &lt;strong&gt;a thief in town&lt;/strong&gt;? I always say we should not trust those outsiders!&amp;quot;&lt;/li&gt;
+&lt;li&gt;&amp;quot;By the way, we are having a small &lt;strong&gt;poker&lt;/strong&gt; get together tonight, would you like to join?&amp;quot;&lt;/li&gt;
+&lt;li&gt;&amp;quot;You will have to forgive me, I am &lt;strong&gt;getting a call&lt;/strong&gt; right now.&amp;quot;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;They phase out of reality for a moment, to then reappear. Their hair color has subtly changed, and nobody notices but you. If they had no hair, they now do. And a &lt;strong&gt;moustache&lt;/strong&gt;.&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&amp;quot;What did you say about &lt;strong&gt;MY MOTHER&lt;/strong&gt;?&amp;quot;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;A limping person, losing a lot of blood from one ear, enters rushing in the room, &lt;strong&gt;whisper something&lt;/strong&gt; in their ear and leaves.&lt;/em&gt; Your contact shrugs, &amp;quot;Nothing, nothing, where were we?&amp;quot;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;A child enters, addressing the person you were talking to as parent and requesting them to &lt;strong&gt;play together&lt;/strong&gt;. The person is fully distracted by this.&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&amp;quot;Now that I think about it, I believe I never showed you my collection of &lt;strong&gt;Battle Butterflies&lt;/strong&gt;? Come on, you gotta see them!&amp;quot;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;The person&#39;s skin starts to be discolored, and after a while they go quiet and excuse themselves to use the &lt;strong&gt;facilities&lt;/strong&gt;. They come back... different.&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;The ground &lt;strong&gt;shakes&lt;/strong&gt;. They don&#39;t even flinch.&lt;/em&gt; &amp;quot;Probably just &lt;u&gt;[[NPC]]&lt;/u&gt;&#39;s latest screw-up. I wonder if they let themself finally explode this time.&amp;quot;&lt;/li&gt;
+&lt;li&gt;&amp;quot;By the way, my &lt;strong&gt;youngest son&lt;/strong&gt; &lt;u&gt;[[NPC]]&lt;/u&gt;, he is very intelligent &lt;em&gt;(read: he is not)&lt;/em&gt; and charming &lt;em&gt;(read: also not)&lt;/em&gt;. Let me introduce him to you, I am sure you both can get along well.&amp;quot;&lt;/li&gt;
+&lt;li&gt;&amp;quot;Heard your target likes &lt;strong&gt;good food&lt;/strong&gt;. Know &lt;u&gt;[[Local Establishment]]&lt;/u&gt;? No? My treat, we&#39;re going!&amp;quot;&lt;/li&gt;
+&lt;li&gt;&amp;quot;I was once &lt;strong&gt;cursed&lt;/strong&gt;, you know? I am all right now, just the occasional toad puking.&amp;quot;&lt;/li&gt;
+&lt;li&gt;&amp;quot;Honestly, I am surprised you came to me. &lt;u&gt;[[NPC]]&lt;/u&gt; told me what you think of me, and it &lt;strong&gt;wasn&#39;t so nice&lt;/strong&gt;.&amp;quot;&lt;/li&gt;
+&lt;li&gt;&amp;quot;I am lucky I managed to buy this place. The &lt;strong&gt;housing market&lt;/strong&gt; has been hard around here, but I was able to invest in the right location at the right time. Time in the market beats timing the market, you know?&amp;quot;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;The person you are talking to keeps on reintroducing themselves, constantly forgetting who you are and how the conversation started.&lt;/em&gt;&lt;/li&gt;
+&lt;/ol&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Characters as Arrows</title>
+    <link href="https://najahiri.blog/4.%20characters-as-arrows/" />
+    <updated>2025-09-22T07:00:00Z</updated>
+    <id>https://najahiri.blog/4.%20characters-as-arrows/</id>
+    <content type="html">&lt;p&gt;Discussions often revolve around character backgrounds and how to build them in a way that allows players to better tie in with the story being told or with the other characters/players at the table.&lt;/p&gt;
+&lt;p&gt;Specifically, a frequent pitfall is to build a character without any motivations to go into an adventure or to get involved with a story. A local folk hero who decides to go adventuring through the world might sound interesting on paper, but unless we understand what made him leave his home, his family, we run the risk of lacking a clear character motivation to help us push forward and embody them when the first decision has to be made.&lt;/p&gt;
+&lt;p&gt;At the same time, as a Game Master, it might sound simple enough to put things along the path the players are headed to and hope they will just engage with them. Attempting to do that will result, more often than not, in your players ignoring your hooks and your quests, just getting interested in the details you did not think of. While this makes for excellent roleplay, it might disrupt any structure you might have had in mind for a plot.&lt;/p&gt;
+&lt;p&gt;This is often addressed by suggesting to create characters with goals and expectations, and while this is a good idea in principle, I find it hard to conceptualize in general. I prefer a different simplification of this idea, which is to think of characters I create for myself or find at tables I run as &lt;strong&gt;arrows&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;An arrow can be described simply as a line with a direction from point A to point B. It inspires a sense of direction, of motion; it&#39;s dynamic, not static. To think of characters as arrows means thinking of them as coming from, and looking for an experience. A character in this sense will have an &lt;strong&gt;origin of the arrow&lt;/strong&gt;, a small detail in the background, an idea of who they were before getting in the adventure, and they will have a &lt;strong&gt;direction of the arrow&lt;/strong&gt;, intended as the goal they start our adventure with. Notice that this will not describe who they are in the moment directly, but that will emerge organically from the two points.&lt;/p&gt;
+&lt;p&gt;Going back to our local folk, we could now think of their arrow origin for example as them being the village&#39;s bread maker, and their arrow&#39;s direction as finding their lost son in the big city. This already gives a lot of fuel to the player, who will be empowered in taking decisions led by the origin or driven by the direction. As such, we have a character who is in motion in the beginning of the session, and not static.&lt;/p&gt;
+&lt;p&gt;Remember, as a Game Master, it is very hard to deal with static characters, as the motion must be provided by the Game Master themselves. On the other hand, having to lead a moving character (and maybe finding the direction together) is way easier. Think of kicking a static point into motion versus guiding an arrow in a new direction.&lt;/p&gt;
+&lt;p&gt;Additionally, as a Game Master, you might want to help new players find these two points for their characters. Especially in a one-shot, spending a couple of minutes helping the players find the answers to these two questions can be very helpful to start your session rolling.&lt;/p&gt;
+&lt;p&gt;So the next time you create a character, try to define their origin and their direction. And if you are a Game Master, see if visualizing this motion helps you run a more dynamic session!&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>An Ode to Professional Players</title>
+    <link href="https://najahiri.blog/5.%20professional-players/" />
+    <updated>2026-03-07T09:00:00Z</updated>
+    <id>https://najahiri.blog/5.%20professional-players/</id>
+    <content type="html">&lt;p&gt;A concept often mentioned in the context of roleplaying games is the one of a &lt;strong&gt;&lt;em&gt;forever DM&lt;/em&gt;&lt;/strong&gt;: sometimes used positively, but mostly with a negative connotation.
+The idea behind this nomenclature is that often there are people who, in a group of friends, play often or always the role of the Dungeon Master.&lt;/p&gt;
+&lt;p&gt;This comes, of course, from the natural fact that if a newly born group wants to start playing, someone will have to step up and take on the role of the &amp;quot;rule knower&amp;quot;, of the adjudicator, and therefore of the DM.
+Once that hat is worn, then, their destiny is signed and fixed, and there is no chance for them but to DM again and again... forever!&lt;/p&gt;
+&lt;p&gt;I don&#39;t like this concept.
+I find the mentality behind it not in line with how I see the hobby in general.&lt;/p&gt;
+&lt;p&gt;First of all, talking about a &lt;em&gt;forever DM&lt;/em&gt; makes one think of DM-ing, running a game, as a curse.
+I for one personally enjoy mastering a game, way more than being a player in someone else&#39;s game. I take pleasure in having in my hands the fate of the world at large, and I especially like to get inspired by my players and led by their decision to evolve the world in a way that I did not expect at first and that will allow their fun to evolve further.
+I like to play the world, I think, way more than I like to play the individuals in it.&lt;/p&gt;
+&lt;p&gt;There is a second pitfall that I think deserves attention: the discussion surrounding the concept of a &lt;em&gt;forever DM&lt;/em&gt; goes hand in hand with the idea that there is something extremely difficult about running a game. After all, why would we not rotate the role more equally if it was easy?&lt;/p&gt;
+&lt;p&gt;I argue first of all that &lt;em&gt;maybe&lt;/em&gt; we &lt;em&gt;should&lt;/em&gt; rotate the role! In my experience, many people played better after running a game themselves, while others found running a game (maybe of a different system they are not used to) even funnier than playing.&lt;/p&gt;
+&lt;p&gt;But even more importantly, I often found players who, at my tables, could bring energy, knowledge and experience to the group, to the point that their role was way more crucial than mine for a positive experience for all the players involved.
+These are what I like to call &lt;strong&gt;&lt;em&gt;professional players&lt;/em&gt;&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;The concept came to my mind as I was talking with a regular player at our open table: they were expressing some negative comments on their position as &amp;quot;simple consumer&amp;quot; at the table, while I argued that their constant presence and energy brought new life and fun for me at the tables. I commended their professionalism as players, and the name came naturally from that.&lt;/p&gt;
+&lt;p&gt;A professional player is defined as such by their approach to the game, of course.
+The understanding of a forever DM is one of an isolated person doing a large portion of the work, but a professional player understands that the load is split.
+They know being present, active and generous at a table is crucial to have a good session, a nice experience and a fun time.
+They know their character and are in control of the impact they will bring to the group.
+They respect the work of all the other players at the table, and worked before on their understanding of the rules, to support each other as well as the Game Master.&lt;/p&gt;
+&lt;p&gt;I argue that if as a community we have the concept of a forever DM to remind us of the complexity of this role, it should only be used together with the one of a professional player. Even better, both have a positive spin to them: a forever DM takes pleasure in creating and running worlds, a professional player enjoys breathing life into the characters, living and animating them.&lt;/p&gt;
+&lt;p&gt;I am grateful for the professional players I have met along my way so far and look forward to the day I will also learn to be one myself!&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>What Is This Hobby of Ours?</title>
+    <link href="https://najahiri.blog/6.%20what-is-this-hobby-of-ours/" />
+    <updated>2026-11-13T20:30:00Z</updated>
+    <id>https://najahiri.blog/6.%20what-is-this-hobby-of-ours/</id>
+    <content type="html">&lt;p&gt;We often find ourselves trying to use words whose definition is not well established or clear. Some definitions are simple to give, some are harder, and for this hobby of ours, even the name is difficult to define: what is a &lt;strong&gt;roleplaying game&lt;/strong&gt;? Since any answer is bound to be imprecise, and could even vary from table to table, instead of defining it clearly I want to provide the reader with tools to support roleplaying as I experience it. If a better understanding of what this hobby is emerges along the way, even better.&lt;/p&gt;
+&lt;h2&gt;What the words mean&lt;/h2&gt;
+&lt;p&gt;We can start from the meaning of the words involved. One thing is certain: in a roleplaying game &lt;em&gt;we sit together and we play a role&lt;/em&gt;; we embody characters in a fictitious scene, and try to understand and take their decisions in their stead. This of course makes for a very loose definition, and encompasses both situations with only one person (a solo roleplaying experience, so to speak) and situations where a group of players describes collective decisions or behaviors of multiple characters and/or of a larger world.&lt;/p&gt;
+&lt;h2&gt;Emergent story&lt;/h2&gt;
+&lt;p&gt;Anyone who has played a roleplaying game will tell you that this is not the whole story. Playing roles at a table has a by-product: more often than not, &lt;em&gt;a story is created and told&lt;/em&gt;. This follows directly from the above: people sit down, play a role, and scene after scene the story emerges. The question, then, is whether the converse holds: is roleplay just a story being told together?&lt;/p&gt;
+&lt;p&gt;To understand this, we first need to make a distinction: a roleplaying game entails a fundamentally different experience depending on whether it is played alone or in a group.
+Someone playing a solo RPG will imagine a series of characters and govern or observe their actions, letting themselves be inspired and creating scenes out of their interactions with the world. The process has two outputs: the experience of the game and, possibly, the story it produces.
+This second output can be refined into a proper story, an artifact of its own, born of the player&#39;s imagination and enjoyment. Here the flow is bidirectional, and it becomes hard to distinguish between writing a story for oneself and playing a solo game.&lt;/p&gt;
+&lt;h2&gt;Group play&lt;/h2&gt;
+&lt;p&gt;When roleplay involves more people, the outputs appear the same (a game is experienced and a story is told), but the way this happens is fundamentally different. If telling a particular story is the goal of the storyteller or of one of the players, and that goal isn&#39;t shared by the group, serious problems will arise.&lt;/p&gt;
+&lt;p&gt;More specifically, at a traditional table with asymmetric roles, if a Game Master comes to the table with a predefined story they want to tell regardless of the players&#39; actions, the players may feel they are simply being carried along on the Game Master&#39;s story boat: the Game Master is playing &lt;em&gt;for&lt;/em&gt; them, not &lt;em&gt;with&lt;/em&gt; them.
+Similarly, if one of the players comes to the table with a prescribed story for their character, unwilling to compromise on it or adapt it to the other players at the table, the result is what is usually called main character syndrome, and the experience at the table is often tainted for anyone else involved (including the player themselves, who will eventually feel the one-sidedness of their approach).
+To me, this shows that at least at a shared table, the story is a result of roleplay, not its goal.&lt;/p&gt;
+&lt;h2&gt;How to support positive roleplay&lt;/h2&gt;
+&lt;p&gt;Since solo play is a case of its own, I&#39;ll leave it aside for the rest of this discussion and focus on how to encourage roleplay rather than individual storytelling in a group. For this, I think two ideas can help players and Game Masters. These ideas are to &lt;strong&gt;Present Consequences&lt;/strong&gt; and &lt;strong&gt;Respect Identity&lt;/strong&gt;.&lt;/p&gt;
+&lt;h3&gt;Present Consequences&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Presenting consequences&lt;/strong&gt; is the concept that for a world to feel alive and organically reactive, people and circumstances need to react consistently to what happens. This is an idea often associated with the Game Master&#39;s role, as the Game Master is supposed to present the players with consequences to their actions. If the players meddle in the world&#39;s politics, the intrigue should grow accordingly; if they piss off the baker, no more bread for them. This also means expanding and adapting the world of the game to the actions of the players.
+Conversely, the players are tasked with presenting consequences to the world they interact with, and this means being responsive to how the world is presented, picking up on tonal cues and responding to the Game Master&#39;s input. If the world feels deadly, players can reflect this in their characters&#39; actions; if the atmosphere is heroic, their characters can take on heroic tasks. A common problem is players misunderstanding, or not paying attention to, the implied atmosphere or worldbuilding. Their actions can then derail the story in a direction the group as a whole never intended.
+If consequences are not presented, the worst outcome is that no game is really happening: there is no real communication, no real exchange, and one might ask whether it is a shared experience at all.&lt;/p&gt;
+&lt;h3&gt;Respect Identity&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Respecting identity&lt;/strong&gt; complements the first idea: just as we are tasked with presenting consequences to the other players&#39; actions, we are tasked with respecting the ideas they bring to the table. As a Game Master, this means that if a player has a clear idea of who their character is, it helps to respect and work with that idea instead of disregarding it&lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;https://najahiri.blog/6.%20what-is-this-hobby-of-ours/#fn1&quot; id=&quot;fnref1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt;. If the player brings a character with special attachments, the Game Master&#39;s task is to describe a world in which those attachments are relevant and respected. This, of course, goes hand in hand with the players respecting the identity of the Game Master&#39;s world, and not bringing in requests or traits of their character which are inconsistent with the world presented. In a grim and bleak world, bringing a happy-go-lucky child with his dog companion might not fit the intended atmosphere for the adventure.
+In short, if identities are not respected, the Game Master ends up carrying the players along on their story boat, or a player falls into main character syndrome; either way, the table&#39;s experience is spoiled.&lt;/p&gt;
+&lt;h2&gt;Reflection&lt;/h2&gt;
+&lt;p&gt;So, while a precise definition of roleplay might not be easy to give, what I can say is that, for me, in a proper roleplaying session the people involved &lt;em&gt;sit together, play a role, present consequences to each other and respect the identities brought to the table&lt;/em&gt;. Out of this experience, more often than not, a story emerges.
+That sounds like enough for me to get out and play!&lt;/p&gt;
+&lt;hr class=&quot;footnotes-sep&quot;&gt;
+&lt;section class=&quot;footnotes&quot;&gt;
+&lt;ol class=&quot;footnotes-list&quot;&gt;
+&lt;li id=&quot;fn1&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;
+How to create a character with a direction and how to work with them is something we already explored in a previous post, &lt;a href=&quot;https://najahiri.blog/4.%20characters-as-arrows/&quot;&gt;Characters as Arrows&lt;/a&gt;.
+ &lt;a href=&quot;https://najahiri.blog/6.%20what-is-this-hobby-of-ours/#fnref1&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/section&gt;
+</content>
+  </entry>
+</feed>

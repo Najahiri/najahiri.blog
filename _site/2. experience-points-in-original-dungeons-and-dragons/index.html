@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+    
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Experience points in Original Dungeons and Dragons | A Hole in the Ground</title>
+    <meta name="title" content="Experience points in Original Dungeons and Dragons | A Hole in the Ground">
+    <meta name="description" content="I decided to look at how leveling up worked in Dungeons and Dragons in older editions.">
+    <meta name="keywords" content="rpg,math,odnd,xp,rpg,rpg design,ttrpg,game master tips,rpg mechanics,math,dice probability,homebrew rules,ttrpg theory,player agency,game mechanics analysis,gm advice,worldbuilding,system design,rpg meta-discussion,Najahiri">
+    <meta name="author" content="Daniele Dimonte">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://najahiri.blog/2. experience-points-in-original-dungeons-and-dragons/">
+    <link rel="shortcut icon" type="image/png" href="/assets/img/favicon.png">
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="/assets/css/main.css">
+</head>	
+
+<body class="flex flex-col h-screen bg-white text-slate-800 wrap-break-word">
+    <header id="header" class="bg-white w-full px-6 py-5 z-50 fixed top-0 shadow-md transition-all transform ease-in-out duration-500">
+  <div class="max-w-5xl mx-auto flex items-center flex-wrap justify-between">
+    <div class="sm:mr-8">
+      <a class="flex items-center" href="/">
+        <span class="text-xl text-teal-700 font-semibold self-center">A Hole in the Ground</span>
+      </a>
+    </div>
+    <nav id="menu" class="order-last md:order-0 items-center grow w-full md:w-auto md:flex hidden mt-2 md:mt-0">
+      
+        <a href="/about" class="block mt-4 md:inline-block md:mt-0 font-medium text-slate-700 hover:text-teal-600 text-base mr-4">About</a>
+      
+        <a href="/tags" class="block mt-4 md:inline-block md:mt-0 font-medium text-slate-700 hover:text-teal-600 text-base mr-4">Tags</a>
+      
+        <a href="/feed.xml" class="block mt-4 md:inline-block md:mt-0 font-medium text-slate-700 hover:text-teal-600 text-base mr-4">RSS Feed</a>
+      
+    </nav>
+    <form id="search" action="/search" class="order-last sm:order-0 grow items-center justify-end hidden sm:block mt-6 sm:mt-0">
+      <label class="visually-hidden" for="header-searchbox">Search here ...</label>
+      <input type="text" id="header-searchbox" name="q" placeholder="Search here ..." class="w-full sm:max-w-xs bg-slate-200 border border-transparent float-right focus:bg-white focus:border-slate-300 focus:outline-none h-8 p-4 placeholder-slate-500 rounded text-slate-700 text-sm">
+    </form>
+    <div id="menu-toggle" class="flex items-center md:hidden text-slate-700 hover:text-teal-600 cursor-pointer sm:ml-6">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu">
+    <line x1="3" y1="12" x2="21" y2="12"></line>
+    <line x1="3" y1="6" x2="21" y2="6"></line>
+    <line x1="3" y1="18" x2="21" y2="18"></line>
+</svg>
+    </div>
+  </div>
+</header>
+    <main class="mx-7 lg:mx-6 mt-32 grow">
+        
+        
+<article class="max-w-5xl mx-auto">
+    <header class="mb-14">
+        <h1 class="text-4xl text-center font-bold leading-normal text-slate-900 mt-0 mb-3">Experience points in Original Dungeons and Dragons</h1>
+        <div class="text-center italic">7 July 2025 16:51</div>
+        
+            <div class="mt-3 text-center">
+                
+                    <a href="/tags/rpg" class="inline-block bg-slate-200 rounded-full px-3 py-1 text-sm font-medium text-slate-700 m-0.5">#rpg</a>
+                
+                    <a href="/tags/math" class="inline-block bg-slate-200 rounded-full px-3 py-1 text-sm font-medium text-slate-700 m-0.5">#math</a>
+                
+                    <a href="/tags/odnd" class="inline-block bg-slate-200 rounded-full px-3 py-1 text-sm font-medium text-slate-700 m-0.5">#odnd</a>
+                
+                    <a href="/tags/xp" class="inline-block bg-slate-200 rounded-full px-3 py-1 text-sm font-medium text-slate-700 m-0.5">#xp</a>
+                
+            </div>
+        
+        
+            <div class="mt-10 -mx-7 md:mx-0">
+                <img class="w-full max-w-2xl mx-auto" src="/assets/img/odnd-hero.png" width="960" height="500" alt="This post thumbnail">
+            </div>
+        
+    </header>
+    <div id="content" class="prose text-slate-800 max-w-none
+        [&_img]:w-[60%] [&_img]:mx-auto [&_img]:block [&_img]:hover:cursor-pointer
+        [&_figcaption]:text-center [&_figcaption]:text-xs [&_figcaption]:mt-2 
+        [&_a]:text-sky-600 [&_a:hover]:underline">
+        <p>I like to look at numbers and (despite my colorblindness) at colorful graphs. As an excuse for doing that, I decided to look at how leveling up worked in Dungeons and Dragons in older editions.</p>
+<p>My secondary goal is to simplify class conversion between older editions of DnD, but to achieve this, I first need to understand their core mechanics. Join me as we explore this process!</p>
+<h1>Introduction</h1>
+<p>When the necessity of telling stories of <strong>heroes</strong> who would become more powerful with time emerged, DnD's designers (like many others before and after them) decided to encode this growth through a <strong>level system</strong>. As your character performs actions, they gain a metacurrency called <strong>experience</strong>, and accumulating more of it increases their level. The higher the level, the stronger the character.</p>
+<p>While the rate of experience gain per level could be constant, if stories focus on characters becoming increasingly powerful over time, it's natural for the experience required between levels to grow progressively larger.</p>
+<h1>Experience points for basic classes</h1>
+<p>The first version of Dungeons and Dragons (usually denoted as ODnD) comes out in 1974 in the form of a boxset containing three little brown books (3LBB), <em>Man &amp; Magic</em>, <em>Monsters &amp; Treasures</em> and <em>The Underworld &amp; Wilderness Adventures</em>. In this first form, the game only featured the three basic classes of <em>Fighting-Man</em>, <em>Magic-User</em>, and <em>Cleric</em><sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>, and the difference between these classes is relatively small, when compared to later editions. While all the numerical values (like saving throws, hit dice or fighting capability/attack matrix) naturally improve as the character levels up, the specific class offers almost no additional skills or abilities to them. Of course, a higher level Magic-User will be able to use higher level magic, and a Fighting-Man who acquired the title of Lord or more will be able to become a Baron of the land, but not more than that is present in the books.</p>
+<p>This means that when we look at the experience needed to level up for each class, the progressions might differ but not substantially. This is easily observed by plotting the experience necessary to level up.</p>
+<figure>
+  <img src="/assets/img/total-exp-per-level-ODnD.png" alt="Total Experience per Level (ODnD)">
+  <figcaption>Total Experience per Level (ODnD)</figcaption>
+</figure>
+<p>While in the graph we see only the plot until level 8-11 (depending on the class), the text explicitly states that &quot;there is no theoretical limit to how high a character might progress&quot;. It then proceeds to neglect any concrete way in which this might be carried on.</p>
+<p>It can be useful, however, to look at the experience gap per level, i.e., the graph plotting the specific amounts necessary to advance from one level to the next. In this case we notice that the experience gap reaches a plateau for the <em>Magic-User</em>.</p>
+<figure>
+  <img src="/assets/img/experience-per-increment-odnd.png" alt="Experience per Increment (ODnD)">
+  <figcaption>Experience per Increment (ODnD)</figcaption>
+</figure>
+<p>This tells us the designers had in mind, at least when 3LBB came out, two things: for low values of experience, some sort of <strong>exponential growth</strong> should be used, and for higher levels a <strong>linear growth</strong>, with a <strong>constant increment</strong> would be the way to go. Interestingly enough, we will see that in the three years in which ODnD received further development, this idea stayed constant, although the span of levels in which the exponential growth would be used became larger and larger. Given that in the expansions we will discuss below higher levels are discussed, it is still worth to make a decision on how to treat higher levels for these three classes.</p>
+<p>For the <em>Magic-User</em> the answer is simple, as both from level 9 to 10 as well as 10 to 11 the necessary experience to level up was equal to 100'000 experience points, so we can confidently fix this as the fixed amount to level up further. This also suggests that for the <em>Fighting-Man</em> we can fix 120'000 as the fixed amount, as this was the amount to level up from level 8 to level 9 and it's comparable with the <em>Magic-User</em>'s amount. For the <em>Cleric</em> the computation is a bit more ambiguous in principle, as the maximum experience to level up for it was 50'000 (7 to 8). Given that the total experience to get to level 8 is 100'000 and that the experience to level up should be somehow comparable to the other two basic classes, we also fix the cleric at a fixed growth of 100'000 for any further level <sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>.</p>
+<p>Before taking a look at the expansion in the later years, it is interesting <sup class="footnote-ref"><a href="#fn3" id="fnref3">[3]</a></sup> to look at a reversed version of our first graph: if the first graph tells us directly how much experience you need to level up, the inverted graph allows us to compare the level progression between classes while keeping the experience amount fixed. A big difference can be expected (and indeed, observed), for higher levels, so we look at this graph only until a total amount of experience of 50'000 (corresponding to levels 6/7).</p>
+<figure>
+  <img src="/assets/img/level-per-experience-odnd.png" alt="Level per Experience (ODnD)">
+  <figcaption>Level per Experience (ODnD)</figcaption>
+</figure>
+<p>Beautiful.</p>
+<h1>Experience points in the supplements</h1>
+<p>Between 1975 and 1976, ODnD receives three supplements, expanding the lore for the world, adding additional rules, and overall refining the game that DnD was shaping to be. For our discussion about experience, we see the notable introduction of several new classes, with very different approaches to leveling up.</p>
+<p>In the <em>Greyhawk</em> (GH) supplement we see the introduction of the <em>Paladin</em> and the first appearance of the <em>Thief</em> (together with its pesky abilities). While the <em>Paladin</em> just follows the experience table of the <em>Fighting-Man</em> (or better, no alternative experience table is given), the <em>Thief</em> makes explicit how to compute experience necessary to level up at higher levels. Indeed, we observe that the linear growth is there confirmed, with a fixed amount (of 125'000 experience points for each level above the 10th) being added for each level up.</p>
+<p>It's in the <em>Blackmoor</em> (BM) supplement that we see new concepts emerge: in BM two classes are introduced, the <em>Monk</em> and the <em>Assassin</em>. For both we now see that the linear behavior emerges way later, with the exponential growth describing the experience distribution also for levels way above the initial ones given in 3LBB. While there we saw explicit values only up to level 11, in the years after the release clearly higher levels had started to hit the table, and BM gives explicit values up to level 16.</p>
+<p>Moreover, the <em>Assassin</em> showed for the first time a way to get experience related to class features, as in the fact that an <em>Assassin</em> gets extra experience if they manage to complete their assassination tasks successfully. So the concept of experience and what it meant to level up was clearly being thought through.</p>
+<p>Finally, while the concept of maximum attainable level was already introduced for demihumans, it's only with the <em>Assassin</em> as well as with the <em>Druid</em>, introduced in <em>Eldritch Wizardry</em> (EW), that a maximum attainable level is set <strong>for classes</strong>.</p>
+<figure>
+  <img src="/assets/img/total-experience-per-level-odnd-&-supplements.png" alt="Total Experience per Level (ODnD & Supplements)">
+  <figcaption>Total Experience per Level (ODnD & Supplements)</figcaption>
+</figure>
+<h1>Conclusion</h1>
+<p>It's fascinating for me to look back at how the first attempts at defining a concept which is now core to modern DnD were carried on. From the get-go, there was an idea of exponential growth, mixed with the easy placeholder solution of linear growth after a threshold. The consequences of a system in which the characters are ever-growing is fascinating, letting a Referee or a player imagine their characters growing indefinitely, at the price of numbers which make no sense. I doubt anyone ever played a level 100 <em>Fighting-Man</em>, but this version of DnD certainly allowed you, at least theoretically, to find the requirements in experience points for it.</p>
+<p>In my opinion, while the necessity for experience came from the requirement of describing characters who could &quot;level up&quot; out of the ordinary into the extra-ordinary, this mixed approach suggests an evolving understanding of the game's ultimate scope. Exponential growth, by its nature, creates an impossibly high ceiling, making it suitable for systems with bounded levels. Conversely, a linear progression aligns better with a system where encounter complexity scales slowly alongside character power. This mix could work only up to a point and it naturally changed in later editions of the game.</p>
+<p>The next step will be to conduct a similar analysis for DnD B/X, where we will see how the introduction of more complex classes required a more thorough reflection on experience points, but I leave this for a future post!</p>
+<hr class="footnotes-sep">
+<section class="footnotes">
+<ol class="footnotes-list">
+<li id="fn1" class="footnote-item"><p>
+Interestingly enough, it also used a description of a character divided in classes and (sic) races, approach that was then put aside with the so-called B/X version of the game (corresponding to the 1977 <em>Basic Set</em> and whose most definitive version can be found in the <em>Rules Cyclopedia</em>, 1991), while it was fully embraced in the Advanced version of the game (usually denoted as ADnD and corresponding to the first iteration of the triple <em>Player's Handbook</em>, <em>Monster Manual</em> and <em>Dungeon Master's Guide</em> from 1977).
+ <a href="#fnref1" class="footnote-backref">↩︎</a></p>
+</li>
+<li id="fn2" class="footnote-item"><p>
+Notice that this is a clearly arbitrary decision. I decided to follow here the direction taken in <a href="https://traversefantasy.itch.io/fmc">Fantastic Medieval Campaign</a>, by Marcia B, but there are different ways to go about this (check <a href="https://whiteboxgame.blogspot.com/">WhiteBox</a> or <a href="https://www.mythmeregames.com/collections/swords-wizardry">Swords &amp; Wizardry</a> for different examples).
+ <a href="#fnref2" class="footnote-backref">↩︎</a></p>
+</li>
+<li id="fn3" class="footnote-item"><p>
+Very much a personal opinion.
+ <a href="#fnref3" class="footnote-backref">↩︎</a></p>
+</li>
+</ol>
+</section>
+
+    </div>
+    <div id="modal" class="hidden fixed top-0 left-0 z-80 w-screen h-screen bg-black/70 flex justify-center items-center">
+        <div class="relative">
+            <a class="fixed -top-0 -right-0 z-100 
+                    flex items-center justify-center pr-4 pt-2"
+                    href="javascript:void(0)" 
+                    onclick="closeModal()">
+                <img src="/assets/img/close.gif" 
+                        alt="Close" 
+                        class="w-5.5 h-5.5 object-contain"/>
+            </a>
+
+            <img id="modal-img" class="max-w-full max-h-screen mx-auto object-cover p-10"/>
+        </div>
+    </div>
+    
+</article>
+        
+    </main>
+    <footer class="mt-20 px-10 py-8 bg-slate-200">
+    <div class="max-w-5xl mx-auto text-slate-700 text-center">
+        © 2026 <a href="/" class="font-medium" target="_blank" rel="noopener">A Hole in the Ground</a>. 
+        Made by <a href="https://daniele.dimonte.me" target="_blank" rel="noopener">Daniele Dimonte</a> 
+        using <a href="https://www.11ty.dev" target="_blank" rel="noopener">Eleventy</a> and <a href="https://tailwindcss.com" target="_blank" rel="noopener">Tailwind CSS</a>.
+    </div>
+</footer>
+    <script src="/assets/js/bundle.js"></script>
+</body>
+
+</html>
